@@ -25,11 +25,14 @@ import chien from './chien.js';
 import tortue from './tortue.js';
 import renard from './renard.js';
 import loup from './loup.js';
+import capybara from './capybara.js';
+import loutre from './loutre.js';
+import ane from './ane.js';
 import { ARTICLES_ACCESSOIRES, EMPLACEMENTS } from './accessoires.js';
 
 export const ESPECES = {};
 export function ajouterEspece(e) { ESPECES[e.id] = e; }
-[poney, dino, sirene, dragon, chat, lapin, chien, tortue, renard, loup].forEach(ajouterEspece);
+[poney, dino, sirene, dragon, chat, lapin, chien, tortue, renard, loup, capybara, loutre, ane].forEach(ajouterEspece);
 
 export const listeEspeces = () => Object.values(ESPECES);
 export const especeDe = (id) => ESPECES[id] || ESPECES.poney;
